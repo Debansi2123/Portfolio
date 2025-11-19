@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Debansi Patro - Projects & Experience</title>
+  <style>
+    /* Include same CSS styles as index.html for consistency */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+      background: #1e1e2f;
+      color: #f0f0f5;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #ffd633;
+      font-weight: bold;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #ff6f61;
+      text-decoration: underline;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ffcc00;
+      margin-bottom: 5px;
+      text-shadow: 2px 2px 4px #00000088;
+    }
+    h2 {
+      background: linear-gradient(90deg, #ff6f61, #ffcc00);
+      padding: 10px 15px;
+      border-radius: 8px;
+      color: #1e1e2f;
+      margin-bottom: 10px;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: 0 3px 8px #fe985178;
+      transition: background 0.5s ease;
+    }
+    h2:hover {
+      background: linear-gradient(90deg, #ffcc00, #ff6f61);
+    }
+    h3 {
+      color: #ffd633;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+    section {
+      background: #2b2b44;
+      padding: 15px 20px;
+      margin-bottom: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px #00000099;
+      transition: background 0.4s ease;
+    }
+    section:hover {
+      background: #3a3a6d;
+    }
+    ul, p {
+      color: #dcdcdc;
+      padding-left: 20px;
+    }
+    .collapsible-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease-out, padding 0.4s ease;
+      padding: 0 0;
+    }
+    .collapsible-content.expanded {
+      max-height: 2000px;
+      overflow: visible;
+      padding: 10px 0;
+      transition: max-height 0.6s ease-in, padding 0.5s ease;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Debansi Patro</h1>
+  <nav>
+    <a href="index.html">Overview</a> |
+    <a href="projects.html">Projects & Experience</a>
+  </nav>
+</header>
+
+<section>
+  <h2 class="collapsible-header">Experience</h2>
+  <div class="collapsible-content expanded">
+    <h3>Data Scientist Intern - SPK-MAK Technologies (June - August 2025)</h3>
+    <ul>
+      <li>Preprocessed raw datasets handling missing values and outliers using Pandas.</li>
+      <li>Scaled features and visualized data distributions with scikit-learn, seaborn, and matplotlib.</li>
+      <li>Built predictive models using real-world datasets.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 class="collapsible-header">Education</h2>
+  <div class="collapsible-content expanded">
+    <ul>
+      <li>Master of Computer Application (MCA), Birla Global University (2024 – Present)</li>
+      <li>Bachelor of Science (Chemistry), Khallikote University, 7.5 CGPA (2021 – 2024)</li>
+      <li>Senior Secondary (Class XII), ISC, DE PAUL School, 89% (2021)</li>
+      <li>Secondary Education (Class X), ICSE, St. Vincent’s Convent School, 84% (2019)</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 class="collapsible-header">Academic Projects</h2>
+  <div class="collapsible-content expanded">
+    <h3>Analysis of Risk using Banking Dataset</h3>
+    <ul>
+      <li>Automated data pipelines, performed exploratory analysis with Python and SQL.</li>
+      <li>Developed interactive dashboards for KPIs visualization using Power BI.</li>
+      <li>Provided insights on customer segmentation and loan trends.</li>
+    </ul>
+
+    <h3>Analysis & Prediction of Child Malnutrition Trends using UNICEF Dataset</h3>
+    <ul>
+      <li>Analyzed data on child stunting, wasting, and overweight metrics globally.</li>
+      <li>Cleaned and merged socioeconomic data for comparative regional studies.</li>
+      <li>Visualized trends with seaborn and matplotlib to identify lagging countries.</li>
+    </ul>
+
+    <h3>Cuisine — Full-stack Website</h3>
+    <ul>
+      <li>Built a responsive web app using HTML, CSS, and JavaScript with API integration for dynamic recipes.</li>
+      <li>Implemented DOM manipulation for interactive recipe display.</li>
+      <li>Ensured adaptive layout and robust error handling.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 class="collapsible-header">Positions of Responsibility</h2>
+  <div class="collapsible-content expanded">
+    <p><strong>TechTrack Club Member</strong> — Birla Global University (2024 – Present)</p>
+    <p>Contributed to workshops, projects, and peer-learning initiatives focused on emerging technologies.</p>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('.collapsible-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      content.classList.toggle('expanded');
+    });
+  });
+</script>
+</body>
+</html>
